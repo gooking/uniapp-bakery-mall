@@ -1,0 +1,60 @@
+{
+	"easycom": {
+		"autoscan": true,
+		"custom": {
+			"^uni-(.*)": "@/uni_modules/uni-$1/components/uni-$1/uni-$1.vue"
+		}
+	},
+	"pages": [
+		{ "path": "pages/index/index", "style": { "navigationStyle": "custom", "navigationBarTitleText": "首页" } },
+		{ "path": "pages/category/index", "style": { "navigationStyle": "custom", "navigationBarTitleText": "分类" } },
+		{ "path": "pages/custom/index", "style": { "navigationStyle": "custom", "navigationBarTitleText": "定制" } },
+		{ "path": "pages/cart/index", "style": { "navigationStyle": "custom", "navigationBarTitleText": "购物车" } },
+		{ "path": "pages/user/index", "style": { "navigationStyle": "custom", "navigationBarTitleText": "我的" } },
+		{ "path": "pages/goods/detail", "style": { "navigationStyle": "custom", "navigationBarTitleText": "" } },
+		{ "path": "pages/login/index", "style": { "navigationStyle": "custom", "navigationBarTitleText": "登录" } },
+		{ "path": "pages/order/checkout", "style": { "navigationStyle": "custom", "navigationBarTitleText": "" } },
+		{ "path": "pages/order/pay", "style": { "navigationStyle": "custom", "navigationBarTitleText": "" } },
+		{ "path": "pages/order/index", "style": { "navigationStyle": "custom", "navigationBarTitleText": "" } },
+		{ "path": "pages/order/detail", "style": { "navigationStyle": "custom", "navigationBarTitleText": "" } },
+		{ "path": "pages/order/refund", "style": { "navigationStyle": "custom", "navigationBarTitleText": "" } },
+{ "path": "pages/order/ticket", "style": { "navigationStyle": "custom", "navigationBarTitleText": "" } },
+{ "path": "pages/member/balance", "style": { "navigationStyle": "custom", "navigationBarTitleText": "" } },
+{ "path": "pages/settings/profile", "style": { "navigationStyle": "custom", "navigationBarTitleText": "" } },
+{ "path": "pages/order/review", "style": { "navigationStyle": "custom", "navigationBarTitleText": "" } },
+		{ "path": "pages/member/recharge", "style": { "navigationStyle": "custom", "navigationBarTitleText": "" } },
+		{ "path": "pages/member/coupons", "style": { "navigationStyle": "custom", "navigationBarTitleText": "" } },
+		{ "path": "pages/member/birthday", "style": { "navigationStyle": "custom", "navigationBarTitleText": "" } },
+		{ "path": "pages/address/list", "style": { "navigationStyle": "custom", "navigationBarTitleText": "" } },
+{ "path": "pages/address/edit", "style": { "navigationStyle": "custom", "navigationBarTitleText": "" } },
+{ "path": "pages/shop/list", "style": { "navigationStyle": "custom", "navigationBarTitleText": "" } },
+		{ "path": "pages/gallery/index", "style": { "navigationStyle": "custom", "navigationBarTitleText": "" } },
+		{ "path": "pages/settings/lang", "style": { "navigationStyle": "custom", "navigationBarTitleText": "" } },
+		{ "path": "pages/notice/detail", "style": { "navigationStyle": "custom", "navigationBarTitleText": "" } },
+{ "path": "pages/score/index", "style": { "navigationStyle": "custom", "navigationBarTitleText": "" } },
+{ "path": "pages/score/logs", "style": { "navigationStyle": "custom", "navigationBarTitleText": "" } },
+{ "path": "pages/member/level", "style": { "navigationStyle": "custom", "navigationBarTitleText": "" } },
+{ "path": "pages/cms/page", "style": { "navigationStyle": "custom", "navigationBarTitleText": "" } }
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "",
+		"navigationBarBackgroundColor": "#FFF9F3",
+		"backgroundColor": "#FFF9F3",
+		"backgroundTextStyle": "dark"
+	},
+	"tabBar": {
+		"color": "#A8927F",
+		"selectedColor": "#E8843C",
+		"backgroundColor": "#FFFFFF",
+		"borderStyle": "white",
+		"list": [
+			{ "pagePath": "pages/index/index", "text": "首页", "iconPath": "static/images/nav/tab-home-off.png", "selectedIconPath": "static/images/nav/tab-home-on.png" },
+			{ "pagePath": "pages/category/index", "text": "分类", "iconPath": "static/images/nav/tab-category-off.png", "selectedIconPath": "static/images/nav/tab-category-on.png" },
+			{ "pagePath": "pages/custom/index", "text": "定制", "iconPath": "static/images/nav/tab-custom-off.png", "selectedIconPath": "static/images/nav/tab-custom-on.png" },
+			{ "pagePath": "pages/cart/index", "text": "购物车", "iconPath": "static/images/nav/tab-cart-off.png", "selectedIconPath": "static/images/nav/tab-cart-on.png" },
+			{ "pagePath": "pages/user/index", "text": "我的", "iconPath": "static/images/nav/tab-mine-off.png", "selectedIconPath": "static/images/nav/tab-mine-on.png" }
+		]
+	},
+	"uniIdRouter": {}
+}

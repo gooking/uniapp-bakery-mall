@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F0975A"/>
+      <stop offset="1" stop-color="#D9732F"/>
+    </linearGradient>
+  </defs>
+  <!-- cream badge -->
+  <circle cx="256" cy="256" r="250" fill="#FFF9F3"/>
+  <!-- caramel ring = private-domain circle -->
+  <circle cx="256" cy="256" r="230" fill="none" stroke="url(#ring)" stroke-width="26"/>
+  <!-- plate -->
+  <ellipse cx="256" cy="366" rx="132" ry="20" fill="#FBE3D0"/>
+  <!-- cake body -->
+  <path d="M152 268 h208 v86 a22 22 0 0 1 -22 22 h-164 a22 22 0 0 1 -22 -22 z" fill="#F4A7B9"/>
+  <!-- filling stripe -->
+  <rect x="152" y="312" width="208" height="14" fill="#E8843C" opacity="0.85"/>
+  <!-- cream with drips -->
+  <path d="M152 272 L152 246 Q152 224 174 224 L338 224 Q360 224 360 246 L360 272
+           Q349 298 338 272 Q327 304 316 272 Q305 296 294 272 Q283 308 272 272
+           Q261 296 250 272 Q239 304 228 272 Q217 296 206 272 Q195 300 184 272
+           Q173 294 162 272 Q156 284 152 272 Z" fill="#FFFDF8"/>
+  <!-- sprinkles -->
+  <rect x="196" y="240" width="14" height="5" rx="2.5" fill="#F4A7B9" transform="rotate(20 203 242)"/>
+  <rect x="248" y="236" width="14" height="5" rx="2.5" fill="#7FB069" transform="rotate(-15 255 238)"/>
+  <rect x="300" y="242" width="14" height="5" rx="2.5" fill="#E8843C" transform="rotate(30 307 244)"/>
+  <!-- cherry -->
+  <path d="M256 190 Q262 168 280 162" fill="none" stroke="#7FB069" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="256" cy="206" r="24" fill="#E5484D"/>
+  <circle cx="248" cy="198" r="7" fill="#FFFFFF" opacity="0.55"/>
+</svg>

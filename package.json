@@ -6,7 +6,7 @@
     "build:mp-weixin": "npx uni-app build --platform mp-weixin --mode production"
   },
   "dependencies": {
-    "apifm-uniapp": "^26.11.29",
+    "apifm-uniapp": "^26.12.12",
     "dayjs": "^1.11.23"
   }
 }
